@@ -121,3 +121,7 @@ HTML semántico (`header`, `main`, `footer`, `nav`, `figure`, `dl`), `aria-label
 - El diseño de tablet no existe en el Figma original; se ha resuelto escalando el diseño móvil con la retícula de 8 columnas.
 - Las imágenes proceden de los SVG del diseño.
 - Los textos de las pestañas "Información técnica" y "Envíos y garantía" son de relleno.
+
+## Enlace GitHub pages
+
+- https://1yuto1.github.io/P3.1-Proyecto-final-responsive-Sass/
