@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iniciar sesión · NODO</title>
+    <meta name="description" content="Accede a tu cuenta NODO." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="./index.html" aria-label="NODO, inicio">NODO<span class="logo__dot"></span></a>
+        <nav class="header__nav" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="./index.html#audio">Audio</a></li>
+            <li><a href="./index.html#escritorio">Escritorio</a></li>
+            <li><a href="./index.html#accesorios">Accesorios</a></li>
+            <li><a href="./producto.html">El universo NODO</a></li>
+          </ul>
+          <div class="header__menu-tools">
+            <button type="button"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search" /></svg> Buscar</button>
+            <a href="./login.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#user" /></svg> Mi cuenta</a>
+            <a href="#"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#cart" /></svg> Carrito <span data-cart-count>0</span></a>
+          </div>
+        </nav>
+        <div class="header__actions">
+          <div class="header__tools">
+            <button class="icon-btn" type="button" aria-label="Buscar"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#search" /></svg></button>
+            <a class="icon-btn" href="./login.html" aria-label="Mi cuenta" aria-current="page"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#user" /></svg></a>
+            <a class="btn btn--outline header__login" href="./login.html">Iniciar sesión <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow" /></svg></a>
+            <a class="cart" href="#" aria-label="Carrito"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#cart" /></svg><span data-cart-count>0</span></a>
+          </div>
+          <button class="header__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="header__bars" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="auth">
+        <div class="container">
+          <div class="auth__box">
+            <h1>Iniciar sesión</h1>
+            <p>Qué bueno verte de nuevo. Accede a tus pedidos, tus favoritos y todo lo que va contigo.</p>
+
+            <form class="login-form" novalidate>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <div class="field__control">
+                  <input id="email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="password">Contraseña</label>
+                <div class="field__control">
+                  <input id="password" name="password" type="password" placeholder="Introduce tu contraseña" autocomplete="current-password" required />
+                  <button class="icon-btn" type="button" data-toggle-password aria-label="Mostrar contraseña"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#eye" /></svg></button>
+                </div>
+              </div>
+              <a class="auth__forgot" href="#">¿Has olvidado tu contraseña?</a>
+              <button class="btn btn--block" type="submit">Iniciar sesión <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow" /></svg></button>
+              <p class="form-status" role="status" hidden></p>
+            </form>
+
+            <div class="auth__register">
+              <p>¿Todavía no tienes una cuenta?</p>
+              <a class="btn btn--outline btn--block" href="#">Crear una cuenta <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#arrow" /></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer footer--light">
+      <div class="container">
+        <div class="footer__legal">
+          <span>© 2026 NODO · Proyecto conceptual</span>
+          <nav aria-label="Legal"><a href="#">Privacidad</a> <a href="#">Cookies</a> <a href="#">Términos de compra</a></nav>
+          <span>España / EUR €</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

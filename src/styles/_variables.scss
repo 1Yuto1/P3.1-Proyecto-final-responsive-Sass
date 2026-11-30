@@ -1,0 +1,193 @@
+/* Base */
+/* color */
+$paleta-accion-hover: #000000;
+$paleta-accion-primaria: #ff5a1f;
+$paleta-accion-pulsado: #cc3d0a;
+$paleta-borde: #d6d7ce;
+$paleta-borde-editorial: #cfd0c8;
+$paleta-borde-sobre-grafito: #45473f;
+$paleta-distintivo-fondo: #ffe8dd;
+$paleta-distintivo-texto: #a52e06;
+$paleta-estado-deshabilitado: #dedfd7;
+$paleta-estado-exito-suave: #e7f0e9;
+$paleta-fondo-base: #f5f4ef;
+$paleta-fondo-imagen: #e8e9e2;
+$paleta-fondo-superficie: #ffffff;
+$paleta-grafito: #20211f;
+$paleta-icono-principal: #000000;
+$paleta-producto-arena: #dad8cf;
+$paleta-texto-deshabilitado: #777a70;
+$paleta-texto-principal: #181916;
+$paleta-texto-secundario: #666960;
+$paleta-texto-sobre-grafito: #b6b9ae;
+/* number */
+$borde-1: 0.0625rem;
+$borde-1-5: 0.0938rem;
+$borde-2: 0.125rem;
+$dimension-seleccion-height-18: 1.125rem;
+$dimension-seleccion-width-18: 1.125rem;
+$dimension-muestra-height-24: 1.5rem;
+$dimension-muestra-width-24: 1.5rem;
+$dimension-guardar-producto-height-32: 2rem;
+$dimension-guardar-producto-width-32: 2rem;
+$dimension-muestra-height-32: 2rem;
+$dimension-boton-height-48: 3rem;
+$dimension-entrada-height-48: 3rem;
+$dimension-muestra-height-100: 6.25rem;
+$dimension-fotografia-editorial-height-230: 14.375rem;
+$dimension-fotografia-de-producto-height-280: 17.5rem;
+$dimension-fotografia-editorial-height-310: 19.375rem;
+$dimension-fotografia-de-producto-height-330: 20.625rem;
+$dimension-imagen-de-campana-height-370: 23.125rem;
+$dimension-nodo-inicio-movil-width-390: 24.375rem;
+$dimension-imagen-de-campana-height-620: 38.75rem;
+$dimension-nodo-inicio-escritorio-width-1440: 90rem;
+$dimension-nodo-moodboard-de-referencias-width-1600: 100rem;
+$dimension-nodo-sistema-de-diseno-width-1600: 100rem;
+$espacio-0: 0rem;
+$espacio-4: 0.25rem;
+$espacio-5: 0.3125rem;
+$espacio-6: 0.375rem;
+$espacio-7: 0.4375rem;
+$espacio-8: 0.5rem;
+$espacio-10: 0.625rem;
+$espacio-12: 0.75rem;
+$espacio-14: 0.875rem;
+$espacio-16: 1rem;
+$espacio-20: 1.25rem;
+$espacio-24: 1.5rem;
+$espacio-28: 1.75rem;
+$espacio-32: 2rem;
+$espacio-36: 2.25rem;
+$espacio-40: 2.5rem;
+$espacio-48: 3rem;
+$espacio-56: 3.5rem;
+$espacio-64: 4rem;
+$espacio-96: 6rem;
+$espacio-160: 10rem;
+$radio-0: 0rem;
+$radio-4: 0.25rem;
+$radio-8: 0.5rem;
+$radio-999: 62.4375rem;
+$reticula-columnas: 0.75rem;
+$reticula-gutter: 1.25rem;
+$reticula-ancho-columna: 4.6875rem;
+$reticula-margen-lateral: 10rem;
+$reticula-span-2: 10.625rem;
+$reticula-span-3: 16.5625rem;
+$reticula-span-4: 22.5rem;
+$reticula-span-6: 34.375rem;
+$reticula-span-8: 46.25rem;
+$reticula-ancho-contenido: 70rem;
+$reticula-span-12: 70rem;
+$tipo-tamano-10: 0.625rem;
+$tipo-tamano-11: 0.6875rem;
+$tipo-tamano-12: 0.75rem;
+$tipo-tamano-13: 0.8125rem;
+$tipo-tamano-14: 0.875rem;
+$tipo-tamano-16: 1rem;
+$tipo-tamano-18: 1.125rem;
+$tipo-tamano-20: 1.25rem;
+$tipo-tamano-22: 1.375rem;
+$tipo-tamano-24: 1.5rem;
+$tipo-tamano-28: 1.75rem;
+$tipo-tamano-30: 1.875rem;
+$tipo-tamano-32: 2rem;
+$tipo-tamano-36: 2.25rem;
+$tipo-tamano-44: 2.75rem;
+$tipo-tamano-48: 3rem;
+$tipo-tamano-52: 3.25rem;
+$tipo-tamano-64: 4rem;
+$tipo-tamano-80: 5rem;
+$tipo-tamano-88: 5.5rem;
+$tipo-tamano-100: 6.25rem;
+$tipo-tamano-230: 14.375rem;
+$tipo-tracking--15: -0.9375rem;
+$tipo-tracking--6: -0.375rem;
+$tipo-tracking--5: -0.3125rem;
+$tipo-tracking--4: -0.25rem;
+$tipo-tracking--2-700000047683716: -0.1688rem;
+$tipo-tracking--2-5999999046325684: -0.1625rem;
+$tipo-tracking--2-5: -0.1563rem;
+$tipo-tracking--2: -0.125rem;
+$tipo-tracking--1-7999999523162842: -0.1125rem;
+$tipo-tracking--0-800000011920929: -0.05rem;
+$tipo-tracking-0-5: 0.0313rem;
+/* string */
+$tipo-estilo-extra-bold: Extra Bold;
+$tipo-estilo-medium: Medium;
+$tipo-estilo-regular: Regular;
+$tipo-estilo-semi-bold: Semi Bold;
+$tipo-familia-ibm-plex-mono: IBM Plex Mono;
+$tipo-familia-inter: Inter;
+/* Claro */
+/* color */
+$accion-hover: #e54912;
+$accion-primaria: #ff5a1f;
+$accion-pulsado: #cc3d0a;
+$borde-editorial: #cfd0c8;
+$borde-sobre-grafito: #45473f;
+$borde-sutil: #d6d7ce;
+$distintivo-fondo: #ffe8dd;
+$distintivo-texto: #a52e06;
+$estado-deshabilitado: #dedfd7;
+$estado-exito-suave: #e7f0e9;
+$fondo-base: $paleta-fondo-base;
+$fondo-grafito: $paleta-grafito;
+$fondo-imagen: $paleta-fondo-imagen;
+$fondo-superficie: $paleta-fondo-superficie;
+$icono-principal: #000000;
+$producto-arena: #dad8cf;
+$texto-deshabilitado: #777a70;
+$texto-principal: #181916;
+$texto-secundario: #666960;
+$texto-sobre-grafito: #b6b9ae;
+
+
+
+
+// Variables añadidas a mano (derivadas de las exportadas)
+
+// Familias tipográficas con fuente de respaldo
+$font-body: #{$tipo-familia-inter}, Arial, sans-serif;
+$font-mono: #{$tipo-familia-ibm-plex-mono}, "Courier New", monospace;
+
+// Pesos (a partir de $tipo-estilo-*)
+$peso-regular: 400;
+$peso-medium: 500;
+$peso-semi-bold: 600;
+$peso-extra-bold: 800;
+
+// Anchura del formulario de acceso
+$ancho-formulario: 26.25rem;
+
+// Mapa de distintivos (se recorre con @each en _components.scss)
+$distintivos: (
+  "destacado": (fondo: $distintivo-fondo,
+    texto: $distintivo-texto,
+  ),
+  "serie": (fondo: $fondo-superficie,
+    texto: $texto-principal,
+  ),
+  "nuevo": (fondo: $distintivo-fondo,
+    texto: $distintivo-texto,
+  ),
+);
+
+$transicion: 0.2s ease;
+
+// Tamaños de pantalla del diseño (ancho × alto en px)
+$pantallas: (
+  "movil": (ancho: 393px,
+    alto: 852px,
+  ),
+  "tablet": (ancho: 768px,
+    alto: 700px,
+  ),
+  "escritorio": (ancho: 1200px,
+    alto: 1080px,
+  ),
+);
+
+// Anchura máxima de la página: contenido de 1120 px (70rem) + 40 px de margen a cada lado
+$ancho-maximo-pagina: $reticula-ancho-contenido + 2 * $espacio-40;

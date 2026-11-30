@@ -1,0 +1,70 @@
+// ==========================================================
+// _layout.scss — retícula: móvil 4 col · tablet 8 col · escritorio 12 col
+// ==========================================================
+@use "variables" as *;
+@use "mixins" as *;
+
+.container {
+  width: 100%;
+  max-width: $ancho-maximo-pagina; // 1200 px: contenido de 1120 px + 2 × 40 px
+  margin-inline: auto;
+  padding-inline: $espacio-20; // móvil 393 px: 20 px de margen
+
+  // Tablet 768 px y escritorio 1200 px: 40 px de margen
+  @include respond-to("medium") {
+    padding-inline: $espacio-40;
+  }
+
+  @include respond-to("large") {
+    padding-inline: $espacio-40;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: $reticula-gutter;
+  grid-template-columns: repeat(4, 1fr);
+
+  @include respond-to("medium") {
+    grid-template-columns: repeat(8, 1fr);
+  }
+
+  @include respond-to("large") {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  // Por defecto (móvil y tablet) cada hijo ocupa todo el ancho
+  > * {
+    grid-column: 1 / -1;
+  }
+}
+
+// Columnas en escritorio: .col-l-1 ... .col-l-12
+@for $i from 1 through 12 {
+  .col-l-#{$i} {
+    @include respond-to("large") {
+      grid-column: span $i;
+    }
+  }
+}
+
+// Columnas en tablet: .col-m-1 ... .col-m-8
+@for $i from 1 through 8 {
+  .col-m-#{$i} {
+    @include respond-to("medium") {
+      grid-column: span $i;
+    }
+  }
+}
+
+.section {
+  padding-block: $espacio-48;
+
+  @include respond-to("large") {
+    padding-block: $espacio-96;
+  }
+}
+
+main {
+  min-height: 50vh;
+}

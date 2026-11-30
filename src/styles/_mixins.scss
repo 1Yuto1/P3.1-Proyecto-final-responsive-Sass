@@ -1,0 +1,108 @@
+// _mixins.scss — gestor de media queries y mixins reutilizables
+@use "sass:map";
+@use "variables" as *;
+
+// --- Breakpoints (mapa) ---
+// Se calculan a partir de los anchos de pantalla del diseño ($pantallas):
+// móvil 393 px · tablet 768 px · escritorio 1200 px
+$ancho-tablet: map.get(map.get($pantallas, "tablet"), "ancho");
+$ancho-escritorio: map.get(map.get($pantallas, "escritorio"), "ancho");
+
+$breakpoints: (
+  "small": (
+    max-width: $ancho-tablet - 1px,
+  ),
+  "medium": (
+    min-width: $ancho-tablet,
+    max-width: $ancho-escritorio - 1px,
+  ),
+  "large": (
+    min-width: $ancho-escritorio,
+  ),
+);
+
+// Uso: @include respond-to("large") { ... }
+@mixin respond-to($breakpoint) {
+  $raw-query: map.get($breakpoints, $breakpoint);
+
+  @if $raw-query {
+    $query: "";
+    @each $prop, $value in $raw-query {
+      $query: if(
+        $query == "",
+        "(#{$prop}: #{$value})",
+        "#{$query} and (#{$prop}: #{$value})"
+      );
+    }
+
+    @media #{$query} {
+      @content;
+    }
+  } @else {
+    @error "No value found for `#{$breakpoint}`. Please make sure it is defined in `$breakpoints` map.";
+  }
+}
+
+// --- Botón (primario, contorno...) ---
+@mixin button($bg, $color, $border, $hover-bg, $hover-color: $color) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $espacio-16;
+  min-height: $dimension-boton-height-48;
+  padding: 0 $espacio-20;
+  background-color: $bg;
+  color: $color;
+  border: $borde-1 solid $border;
+  border-radius: $radio-4;
+  font-family: $font-body;
+  font-size: $tipo-tamano-14;
+  font-weight: $peso-semi-bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color $transicion,
+    color $transicion,
+    border-color $transicion;
+
+  &:hover {
+    background-color: $hover-bg;
+    border-color: $hover-bg;
+    color: $hover-color;
+  }
+}
+
+// --- Etiqueta en monoespaciada (eyebrows, datos técnicos) ---
+@mixin mono-label($size: $tipo-tamano-11, $color: $texto-secundario) {
+  font-family: $font-mono;
+  font-size: $size;
+  letter-spacing: $tipo-tracking-0-5;
+  text-transform: uppercase;
+  color: $color;
+}
+
+// --- Titular con tamaño y tracking del sistema de diseño ---
+@mixin heading($size, $tracking, $weight: $peso-semi-bold, $line-height: 1) {
+  font-family: $font-body;
+  font-size: $size;
+  font-weight: $weight;
+  letter-spacing: $tracking;
+  line-height: $line-height;
+  margin: 0;
+}
+
+// --- Imagen de producto con fondo neutro ---
+@mixin media($height) {
+  position: relative;
+  height: $height;
+  margin: 0;
+  background-color: $fondo-imagen;
+  border-radius: $radio-4;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

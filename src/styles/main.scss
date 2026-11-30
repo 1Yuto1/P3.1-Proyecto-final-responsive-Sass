@@ -1,0 +1,6 @@
+// main.scss — punto de entrada. Se usa @use (no @import).
+@use "variables";
+@use "mixins";
+@use "globals";
+@use "layout";
+@use "components";
