@@ -1,6 +1,8 @@
 # NODO · Práctica 3.1: Maquetación responsive con SASS y Vite
 
-> Diseño de Interfaces · S2DAW
+> Diseño de Interfaces Web · S2DAW
+ 
+## Trabajo realizado por Victor Kirilov Velev
 
 Sitio web de **NODO**, una marca conceptual de tecnología de audio. Se ha maquetado a partir del diseño de Figma (versiones móvil, tablet y escritorio) usando **SASS** y **Vite**.
 
@@ -122,6 +124,14 @@ HTML semántico (`header`, `main`, `footer`, `nav`, `figure`, `dl`), `aria-label
 - Las imágenes proceden de los SVG del diseño.
 - Los textos de las pestañas "Información técnica" y "Envíos y garantía" son de relleno.
 
-## Enlace GitHub pages
+## Enlace GitHub
 
-- https://1yuto1.github.io/P3.1-Proyecto-final-responsive-Sass/
+- https://github.com/1Yuto1/P3.1-Proyecto-final-responsive-Sass
+
+## GitHub pages enlace
+
+- https://1yuto1.github.io/P3.1-Proyecto-final-responsive-Sass/ 
+
+## Enlace Figma
+
+- https://www.figma.com/design/0QqC0Qy4O8Uha8lcGnX5V4/Sin-t%C3%ADtulo?node-id=10-7419&t=vAsMQSj7Zm37boGj-1
